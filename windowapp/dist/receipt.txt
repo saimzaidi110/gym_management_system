@@ -1,0 +1,22 @@
+╔═══════════════════════════════╗
+    ║   SUPER SHOP RECEIPT      ║
+    ╚═══════════════════════════════╝
+
+    Bill #: 6254
+    Customer: Ibtesam
+    📅 29-12-2025  ⏰ 11:12 PM
+
+    Soap         x 20  Rs 1000
+    Butter       x 10  Rs 700
+    Mouse        x 400  Rs 40000
+
+    ──────────────────────────────
+    Subtotal:         Rs 41700
+    🎁 Discount (10%):   Rs 4170.0
+    After Discount:   Rs 37530.0
+    GST (18%):        Rs 6755.40
+    ══════════════════════════════
+
+    💰 TOTAL:      Rs 44285.40
+
+    Thank you for shopping with us!

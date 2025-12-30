@@ -1,0 +1,76 @@
+{
+  "users": [
+    {
+      "id": "A1",
+      "role": "admin",
+      "name": "Admin",
+      "username": "admin",
+      "password_hash": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+      "assigned_trainer_id": null
+    }
+  ],
+  "trainer_notes": [],
+  "products": [
+    {
+      "id": "P1",
+      "name": "Protein",
+      "price": 25.0,
+      "stock": 50
+    },
+    {
+      "id": "P2",
+      "name": "Water Bottle",
+      "price": 5.0,
+      "stock": 100
+    },
+    {
+      "id": "P3",
+      "name": "Gym Dress",
+      "price": 15.0,
+      "stock": 40
+    },
+    {
+      "id": "P4",
+      "name": "Equipments",
+      "price": 0.0,
+      "stock": 0
+    },
+    {
+      "id": "P5",
+      "name": "Machines (Treadmill etc.)",
+      "price": 0.0,
+      "stock": 0
+    }
+  ],
+  "membership_plans": [
+    {
+      "id": "M1",
+      "name": "6 Months",
+      "base_price": 120.0,
+      "options": {
+        "without_machines_and_trainer": 0.0,
+        "with_machines": 30.0,
+        "with_trainer": 50.0,
+        "with_trainer_and_machines": 70.0
+      }
+    },
+    {
+      "id": "M2",
+      "name": "1 Year",
+      "base_price": 200.0,
+      "options": {
+        "without_machines_and_trainer": 0.0,
+        "with_machines": 50.0,
+        "with_trainer": 80.0,
+        "with_trainer_and_machines": 110.0
+      }
+    }
+  ],
+  "purchases": [],
+  "counters": {
+    "user": 1,
+    "trainer": 1,
+    "product": 5,
+    "purchase": 0
+  }
+}
